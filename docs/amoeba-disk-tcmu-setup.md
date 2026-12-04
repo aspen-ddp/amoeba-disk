@@ -27,7 +27,7 @@ marked *verify on first run* could not be checked without root.
 * A running Aspen system and a client config (`aspen-client-config.yaml`).
 * An allocation group with a maximum slice size, holding one or more storage pools. A disk's objects are spread
   across the group's pools, so it can grow larger than any one pool. For example, with an existing device set
-  `<devset>`:
+  `<devset>` (`aspen` is the program of the Aspen repository):
 
       aspen create-pool <client-config> amoeba-disk-pool-1 random-access-reed-solomon 16 10 12 <devset> \
           --backend fsif --max-object-size 5120000 --segment-count <n>
@@ -43,26 +43,28 @@ marked *verify on first run* could not be checked without root.
 
 ## Walk-through: one machine, from nothing
 This makes a test system in `local/`, which git ignores, and mounts a disk from it on `/mnt/vd1`. The prerequisites
-above are needed, except for the Aspen system and its group, which it creates. Build first, as yourself, so that the
-launchers' classpath cache exists and root does not invoke sbt:
+above are needed, except for the Aspen system and its group, which it creates. It also needs a checkout of Aspen beside
+this one, in `../aspen`. Build both first, as yourself, so that the launcher's classpath cache exists and root does not
+invoke sbt:
 
+    (cd ../aspen && git submodule update --init && sbt publishLocal)
     sbt compile
     ./amoeba-disk --help
     mkdir -p local && cd local
 
 Create the system and start its host. Leave the host running, and use a second terminal, also in `local/`, for the rest:
 
-    ../aspen bootstrap bootstrap-host bootstrap-host 127.0.0.1 replication 2 3 3
-    ../aspen host bootstrap-host
+    ../../aspen/aspen bootstrap bootstrap-host bootstrap-host 127.0.0.1 replication 2 3 3
+    ../../aspen/aspen host bootstrap-host
 
 `bootstrap` wrote `aspen-client-config.yaml`, which every later command needs. Create an allocation group, a pool in it,
 and the disk:
 
-    ../aspen create-allocation-group aspen-client-config.yaml agroup 0 random-access-reed-solomon 16 10 12 \
+    ../../aspen/aspen create-allocation-group aspen-client-config.yaml agroup 0 random-access-reed-solomon 16 10 12 \
         --max-slice-size 524288
-    ../aspen create-pool aspen-client-config.yaml fsifpool random-access-reed-solomon 16 10 12 bootstrap \
+    ../../aspen/aspen create-pool aspen-client-config.yaml fsifpool random-access-reed-solomon 16 10 12 bootstrap \
         --backend fsif --max-object-size 5242880 --segment-count 10240
-    ../aspen add-pool-to-group aspen-client-config.yaml fsifpool agroup
+    ../../aspen/aspen add-pool-to-group aspen-client-config.yaml fsifpool agroup
     ../amoeba-disk create aspen-client-config.yaml vd1 10G --group agroup
 
 Serve it over iSCSI on 127.0.0.1, log in, format, mount, and run a short fio job (`SMOKE=0` skips fio):
@@ -95,7 +97,8 @@ package's `/etc/dbus-1/system.d/tcmu-runner.conf` may already allow the same; le
 It must run as root (it maps the TCMU rings, writes configfs and owns the D-Bus name) and exits with
 `Error: amoeba-disk serve must run as root` otherwise. The `amoeba-disk` launcher passes
 `--enable-native-access=ALL-UNNAMED`, which the Foreign Function & Memory calls need. Run `./amoeba-disk --help` once as
-yourself first, so the launcher's classpath cache exists and root does not invoke sbt; under `sudo`, pass `JAVA_HOME` if
+yourself first, and again after each `sbt publishLocal` in Aspen, so the launcher's classpath cache is current and root
+does not invoke sbt; under `sudo`, pass `JAVA_HOME` if
 java is not on root's PATH.
 
 At startup it opens the TCMU netlink socket, takes the D-Bus name, serves any `user:aspen` devices that already exist

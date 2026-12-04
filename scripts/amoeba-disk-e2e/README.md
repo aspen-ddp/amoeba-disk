@@ -18,8 +18,8 @@ Aspen system to a mounted disk.
   scripts refuse to run while it is active.
 * A running Aspen system, a client config, and an existing disk (`amoeba-disk create <client-config> vd1 10G --group
   <group>`).
-* The launcher's classpath cache: run `./amoeba-disk --help` once as yourself first, so that root does not invoke
-  sbt. Under `sudo`, pass `JAVA_HOME` if java is not on root's PATH.
+* The launcher's classpath cache: run `./amoeba-disk --help` once as yourself first, and again after each `sbt
+  publishLocal` in Aspen, so that root does not invoke sbt. Under `sudo`, pass `JAVA_HOME` if java is not on root's PATH.
 
 ## Scripts
 Each reads its settings from the environment; `common.sh` has the defaults (`DISK=vd1`, `SIZE=10G`,

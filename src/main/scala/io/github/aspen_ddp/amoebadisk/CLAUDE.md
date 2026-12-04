@@ -29,7 +29,7 @@
   `assemble` binary search, and `SegmentMap.slice` takes the dirty ones. A commit makes a fixed number of linear passes
   (`snapshot`, `overlapping`, `mergeAll`, `removeUpTo`), never one per write
 - The block map's `LruTierCache(anyRoot = true)` relies on it being the single writer; `BlockMap.refresh` clears it
-  (`client/tkvl/CLAUDE.md`)
+  (Aspen's `client/tkvl/CLAUDE.md`)
 - `amoeba-disk serve` drives the kernel's TCMU interface directly through FFM (`amoebadisk.tcmu`: netlink, configfs, the
   `/dev/uioN` ring, SCSI emulation in `amoebadisk.tcmu.scsi`; Java parts under `src/main/java/.../amoebadisk`) and owns
   `org.kernel.TCMUService1` on the system D-Bus so targetcli sees `user:aspen`. It runs as root and refuses to start

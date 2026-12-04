@@ -6,11 +6,11 @@ and where to look when adding a feature or chasing a bug.
 
 Related documents:
 
-- `docs/superpowers/specs/2026-10-30-iscsi-tcmu-target-design.md`: the original design spec (the engine and its
+- `docs/superpowers/specs/archive/2026-10-30-iscsi-tcmu-target-design.md`: the original design spec (the engine and its
   requirements).
-- `docs/superpowers/specs/2026-10-31-native-tcmu-design.md`: the design of the native TCMU frontend that replaced
+- `docs/superpowers/specs/archive/2026-10-31-native-tcmu-design.md`: the design of the native TCMU frontend that replaced
   tcmu-runner (requirements and decisions).
-- `docs/superpowers/specs/2026-12-03-vdisk-alua-failover-design.md`: the design of write-through, the lease and ALUA
+- `docs/superpowers/specs/archive/2026-12-03-vdisk-alua-failover-design.md`: the design of write-through, the lease and ALUA
   failover.
 - `docs/superpowers/plans/2026-10-30-vdisk-engine.md` and `2026-10-31-native-tcmu.md`: the implementation plans for
   the engine and the native frontend. (`2026-10-31-tcmu-bridge.md` is the plan of the removed tcmu-runner bridge.)
@@ -131,7 +131,7 @@ not emit for primitive type arguments.
 | `cmdline/Main.scala` | The `amoeba-disk` program: `create`, `list`, `grow`, `delete`, `set-write-cache`, `set-access`, and `serve [--network-cache-dir]` (`run_amoeba_disk_server`, `tcmuEventLoop`). |
 | `deploy/dbus/org.kernel.TCMUService1.conf` | The D-Bus policy that lets root own `org.kernel.TCMUService1`. Installed in `/etc/dbus-1/system.d/`. |
 | `scripts/amoeba-disk-e2e/` | Root-only end-to-end scripts: setup, restart under I/O, grow, the kernel's ALUA pass-through, two-host failover, teardown, and fio jobs. |
-| `aspen`, `.jvmopts` | Both pass `--enable-native-access=ALL-UNNAMED` (the launcher's java command and the sbt test JVM). |
+| `amoeba-disk`, `.jvmopts` | Both pass `--enable-native-access=ALL-UNNAMED` (the launcher's java command and the sbt test JVM). |
 | `submodules/tcmu-runner` | tcmu-runner v1.5.4 sources: the reference for kernel interaction and SCSI behavior. Not built. |
 
 ## 3. How a disk is stored in Aspen

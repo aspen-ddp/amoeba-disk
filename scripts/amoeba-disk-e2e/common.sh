@@ -37,7 +37,7 @@ refuse_tcmu_runner() {
   fi
 }
 
-# The JVM's command line. The aspen launcher runs java as its child, so the JVM is what has to be killed.
+# The JVM's command line. The amoeba-disk launcher runs java as its child, so the JVM is what has to be killed.
 SERVER_PATTERN='io\.github\.aspen_ddp\.amoebadisk\.cmdline\.Main serve'
 
 server_pid() {
