@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.RingLayout.*
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.RingLayout.*
 
 import java.lang.foreign.{Arena, MemorySegment}
 import java.lang.foreign.ValueLayout.{JAVA_BYTE, JAVA_INT, JAVA_LONG_UNALIGNED, JAVA_SHORT}

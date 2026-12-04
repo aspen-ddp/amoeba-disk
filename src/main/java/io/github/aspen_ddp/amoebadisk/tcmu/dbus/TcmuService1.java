@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.dbus;
+package io.github.aspen_ddp.amoebadisk.tcmu.dbus;
 
 import org.freedesktop.dbus.Tuple;
 import org.freedesktop.dbus.annotations.DBusBoundProperty;

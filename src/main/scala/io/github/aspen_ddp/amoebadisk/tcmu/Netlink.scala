@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Libc, Linux, SysError}
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Libc, Linux, SysError}
 
 import java.lang.foreign.{Arena, MemorySegment}
 import java.lang.foreign.ValueLayout.{JAVA_BYTE, JAVA_INT, JAVA_SHORT}

@@ -1,12 +1,12 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 import io.github.aspen_ddp.aspen.IntegrationTestSuite
 import io.github.aspen_ddp.aspen.client.internal.allocation.PoolObjectAllocator
 import io.github.aspen_ddp.aspen.common.Radicle
 import io.github.aspen_ddp.aspen.common.ida.{IDA, RandomAccessReedSolomon}
-import io.github.aspen_ddp.aspen.amoebadisk.*
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskTestConfig.NoRenewals
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.FakeKernel.{read10, write10}
+import io.github.aspen_ddp.amoebadisk.*
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskTestConfig.NoRenewals
+import io.github.aspen_ddp.amoebadisk.tcmu.FakeKernel.{read10, write10}
 import org.scalatest.Assertion
 
 import scala.collection.mutable.ListBuffer

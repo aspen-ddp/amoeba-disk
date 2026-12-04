@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import java.util.UUID
 
@@ -11,7 +11,7 @@ import io.github.aspen_ddp.aspen.common.{DataBuffer, Radicle}
 import io.github.aspen_ddp.aspen.common.objects.{DataObjectPointer, Insert, IntegerKeyOrdering, Key, KeyAlreadyExists,
   KeyValueObjectPointer, ObjectPointer, ObjectRevision, Value}
 import io.github.aspen_ddp.aspen.common.transaction.KeyValueUpdate
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.*
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.*
 
 import scala.concurrent.{ExecutionContext, Future}
 import scala.concurrent.duration.FiniteDuration

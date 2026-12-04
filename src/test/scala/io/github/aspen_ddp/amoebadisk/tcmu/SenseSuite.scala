@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{ErrorMap, ScsiResult, ScsiStatus, Sense}
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{ErrorMap, ScsiResult, ScsiStatus, Sense}
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 

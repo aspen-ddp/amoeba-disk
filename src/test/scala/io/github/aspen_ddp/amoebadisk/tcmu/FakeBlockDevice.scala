@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.{DiskGeometry, DiskSettings, FenceState, LockState, LockableBlockDevice}
+import io.github.aspen_ddp.amoebadisk.{DiskGeometry, DiskSettings, FenceState, LockState, LockableBlockDevice}
 
 import java.util.UUID
 import scala.collection.immutable.ArraySeq

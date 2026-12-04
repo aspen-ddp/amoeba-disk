@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 /** A target port of a TCMU device's LUN: the SCSI relative target port id, its transport protocol id and whether the
   * kernel's target portal group is enabled.

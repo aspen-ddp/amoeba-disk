@@ -1,12 +1,12 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi
+package io.github.aspen_ddp.amoebadisk.tcmu.scsi
 
 import java.util.concurrent.atomic.{AtomicBoolean, AtomicLong}
 
 import scala.collection.mutable
 import scala.concurrent.{ExecutionContext, Future, Promise}
 
-import io.github.aspen_ddp.aspen.amoebadisk.{AmoebaDiskError, LockableBlockDevice}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.{DeviceSettings, FailureLog}
+import io.github.aspen_ddp.amoebadisk.{AmoebaDiskError, LockableBlockDevice}
+import io.github.aspen_ddp.amoebadisk.tcmu.{DeviceSettings, FailureLog}
 import scribe.Level
 
 /** What a TCMU device needs to run one command. Expected errors (a bad request, a disk error) become a CHECK

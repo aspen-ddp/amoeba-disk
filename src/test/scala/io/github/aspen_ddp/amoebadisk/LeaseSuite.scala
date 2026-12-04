@@ -1,11 +1,11 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.{IntegrationTestSuite, LaggingStores, LogCapture, TestNetwork}
 import io.github.aspen_ddp.aspen.client.{DataObjectState, ReadTimeout}
 import io.github.aspen_ddp.aspen.client.internal.allocation.PoolObjectAllocator
 import io.github.aspen_ddp.aspen.common.Radicle
 import io.github.aspen_ddp.aspen.common.pool.PoolId
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskTestConfig.NoRenewals
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskTestConfig.NoRenewals
 
 import java.util.UUID
 import java.util.concurrent.ConcurrentLinkedQueue

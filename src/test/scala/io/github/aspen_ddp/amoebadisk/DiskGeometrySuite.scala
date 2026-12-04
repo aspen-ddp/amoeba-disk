@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers

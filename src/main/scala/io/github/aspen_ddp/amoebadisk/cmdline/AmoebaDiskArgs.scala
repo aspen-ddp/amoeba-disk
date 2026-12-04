@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk.cmdline
+package io.github.aspen_ddp.amoebadisk.cmdline
 
 import io.github.aspen_ddp.aspen.cmdline.{ClientArgs, ProgramArgs}
-import io.github.aspen_ddp.aspen.amoebadisk.{DiskAccess, WriteCache}
+import io.github.aspen_ddp.amoebadisk.{DiskAccess, WriteCache}
 
 /** The options of every `amoeba-disk` command */
 case class AmoebaDiskArgs(mode: String = "",

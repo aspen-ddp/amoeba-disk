@@ -120,7 +120,7 @@ The main thing to understand is that **the disk is a cache with a single writer.
 | `scsi/Alua.scala` | Explicit ALUA for one alua device: access states, REPORT and SET TARGET PORT GROUPS, the port designators of VPD page 0x83. |
 | `dbus/TcmuDbusService.scala` | `HandlerLogic` (CheckConfig/ChangeMedium/ConfigDesc logic) and `TcmuDbusService` (the system-bus objects and name). |
 
-`src/main/java/io/github/aspen_ddp/aspen/amoebadisk/tcmu/dbus/TcmuService1.java` declares the `org.kernel.TCMUService1` D-Bus
+`src/main/java/io/github/aspen_ddp/amoebadisk/tcmu/dbus/TcmuService1.java` declares the `org.kernel.TCMUService1` D-Bus
 interface. It is in Java because dbus-java derives D-Bus signatures from Java generic signatures, which Scala does
 not emit for primitive type arguments.
 

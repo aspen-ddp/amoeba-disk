@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi
+package io.github.aspen_ddp.amoebadisk.tcmu.scsi
 
 import java.nio.ByteBuffer
 import java.util.concurrent.{CompletableFuture, TimeUnit}
@@ -7,8 +7,8 @@ import scala.concurrent.duration.*
 import scala.concurrent.{ExecutionContext, Future, Promise}
 import scala.util.{Failure, Success, Try}
 
-import io.github.aspen_ddp.aspen.amoebadisk.{LockState, LockableBlockDevice}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.{FailureLog, PortGroup, PortGroups, TargetPort}
+import io.github.aspen_ddp.amoebadisk.{LockState, LockableBlockDevice}
+import io.github.aspen_ddp.amoebadisk.tcmu.{FailureLog, PortGroup, PortGroups, TargetPort}
 import scribe.Level
 
 /** Explicit ALUA for a disk that several hosts serve, each through its own target port group. An initiator asks which

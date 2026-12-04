@@ -1,10 +1,10 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.dbus
+package io.github.aspen_ddp.amoebadisk.tcmu.dbus
 
 import io.github.aspen_ddp.aspen.client.AspenClient
-import io.github.aspen_ddp.aspen.amoebadisk.DiskCatalog
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.DiskNotFound
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.Cfgstring
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.Linux
+import io.github.aspen_ddp.amoebadisk.DiskCatalog
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.DiskNotFound
+import io.github.aspen_ddp.amoebadisk.tcmu.Cfgstring
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.Linux
 import org.freedesktop.dbus.DBusPath
 import org.freedesktop.dbus.connections.impl.{DBusConnection, DBusConnectionBuilder}
 import org.freedesktop.dbus.interfaces.{DBus, ObjectManager}

@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 /** When a WRITE completes: after it is durable, or from memory with durability at FLUSH/FUA */
 enum WriteCache(val label: String):

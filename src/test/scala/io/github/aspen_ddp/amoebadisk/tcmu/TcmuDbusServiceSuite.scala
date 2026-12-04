@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.DiskNotFound
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.dbus.{HandlerLogic, TcmuDbusService}
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.DiskNotFound
+import io.github.aspen_ddp.amoebadisk.tcmu.dbus.{HandlerLogic, TcmuDbusService}
 import org.freedesktop.dbus.Marshalling
 import org.freedesktop.dbus.messages.ExportedObject
 import org.scalatest.funsuite.AnyFunSuite

@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 /** The piece of a request that falls within a single block object */
 final case class BlockSegment(blockIndex: Long, offsetInBlock: Int, length: Int, offsetInRequest: Int)

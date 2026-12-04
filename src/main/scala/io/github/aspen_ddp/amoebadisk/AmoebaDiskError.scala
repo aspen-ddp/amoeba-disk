@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 /** Errors reported by the virtual disk engine */
 sealed abstract class AmoebaDiskError(msg: String) extends Exception(msg)

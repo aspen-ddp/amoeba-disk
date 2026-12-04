@@ -1,11 +1,11 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.IntegrationTestSuite
 import io.github.aspen_ddp.aspen.client.DataObjectState
 import io.github.aspen_ddp.aspen.client.internal.allocation.PoolObjectAllocator
 import io.github.aspen_ddp.aspen.common.Radicle
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.{FailureLog, PortGroup, PortGroups, TargetPort}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Alua, ScsiResult, Sense}
+import io.github.aspen_ddp.amoebadisk.tcmu.{FailureLog, PortGroup, PortGroups, TargetPort}
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Alua, ScsiResult, Sense}
 
 import java.util.concurrent.ConcurrentLinkedQueue
 import java.util.concurrent.atomic.AtomicLong

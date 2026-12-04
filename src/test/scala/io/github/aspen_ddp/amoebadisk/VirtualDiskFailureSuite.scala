@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.IntegrationTestSuite
 import io.github.aspen_ddp.aspen.client.{DataObjectRangeState, ObjectAllocator}
@@ -7,7 +7,7 @@ import io.github.aspen_ddp.aspen.common.{DataBuffer, Radicle}
 import io.github.aspen_ddp.aspen.common.objects.ObjectRevision
 import io.github.aspen_ddp.aspen.common.transaction.TransactionId
 import io.github.aspen_ddp.aspen.common.ida.{IDA, RandomAccessReedSolomon}
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskTestConfig.NoRenewals
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskTestConfig.NoRenewals
 
 import java.util.UUID
 import scala.collection.mutable.ListBuffer

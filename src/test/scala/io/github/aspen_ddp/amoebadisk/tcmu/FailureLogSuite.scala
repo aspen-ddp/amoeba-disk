@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
@@ -27,7 +27,7 @@ class FailureLogSuite extends AnyFunSuite with Matchers:
     fx.log.report("command-error", "cmd_id=3 failed", "ring", Some(cause))
     val List(full) = fx.at(Level.Error): @unchecked
     full should startWith ("dev1 (uio3, disk vd1): command-error: cmd_id=1 failed; ring\njava.lang.IllegalStateException: boom")
-    full should include ("at io.github.aspen_ddp.aspen.amoebadisk.tcmu.FailureLogSuite")
+    full should include ("at io.github.aspen_ddp.amoebadisk.tcmu.FailureLogSuite")
     val List(summary) = fx.at(Level.Warn): @unchecked
     summary should include ("2 more command-error since")
     summary should not include ("IllegalStateException")

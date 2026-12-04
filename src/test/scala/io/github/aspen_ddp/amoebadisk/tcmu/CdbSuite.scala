@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Cdb, Op}
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Cdb, Op}
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 

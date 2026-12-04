@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys
+package io.github.aspen_ddp.amoebadisk.tcmu.sys
 
 import java.lang.foreign.ValueLayout.{ADDRESS, JAVA_INT, JAVA_LONG, JAVA_SHORT}
 import java.lang.foreign.{Arena, FunctionDescriptor, Linker, MemoryLayout, MemorySegment}

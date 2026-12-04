@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 import io.github.aspen_ddp.aspen.IntegrationTestSuite
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.ScsiStatus
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.ScsiStatus
 import org.scalatest.Assertion
 
 import java.nio.ByteBuffer

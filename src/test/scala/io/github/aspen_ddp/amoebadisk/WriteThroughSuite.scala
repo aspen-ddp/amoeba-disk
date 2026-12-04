@@ -1,10 +1,10 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.IntegrationTestSuite
 import io.github.aspen_ddp.aspen.client.internal.allocation.PoolObjectAllocator
 import io.github.aspen_ddp.aspen.common.Radicle
 import io.github.aspen_ddp.aspen.common.ida.{IDA, RandomAccessReedSolomon}
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskTestConfig.NoRenewals
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskTestConfig.NoRenewals
 
 import java.util.Arrays
 import java.util.concurrent.atomic.AtomicInteger

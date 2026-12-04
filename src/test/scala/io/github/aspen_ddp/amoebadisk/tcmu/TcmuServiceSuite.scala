@@ -1,11 +1,11 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.{AmoebaDiskError, DiskAccess, DiskGeometry, DiskSettings, LockState,
+import io.github.aspen_ddp.amoebadisk.{AmoebaDiskError, DiskAccess, DiskGeometry, DiskSettings, LockState,
   LockableBlockDevice, WriteCache}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.FakeKernel.read10
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.RingLayout.MbVersion
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.ScsiStatus
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Linux, SysError}
+import io.github.aspen_ddp.amoebadisk.tcmu.FakeKernel.read10
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.RingLayout.MbVersion
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.ScsiStatus
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Linux, SysError}
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 import scribe.Level

@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi
+package io.github.aspen_ddp.amoebadisk.tcmu.scsi
 
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError
 
 /** Outcome of one SCSI command. `readLen` is the number of bytes returned to the initiator for a read. */
 final case class ScsiResult(status: Int, sense: Array[Byte] = Array.empty, readLen: Option[Int] = None)

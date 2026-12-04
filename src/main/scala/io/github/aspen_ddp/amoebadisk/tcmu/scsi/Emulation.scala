@@ -1,11 +1,11 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi
+package io.github.aspen_ddp.amoebadisk.tcmu.scsi
 
 import java.nio.ByteBuffer
 import java.nio.charset.StandardCharsets.US_ASCII
 
 import scala.annotation.tailrec
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.DeviceSettings
+import io.github.aspen_ddp.amoebadisk.tcmu.DeviceSettings
 
 /** Emulation of the SCSI commands that do not touch disk data, following tcmu-runner's `scsi.c` and
   * `tcmur_cmd_handler.c:handle_sync_cmd`. INQUIRY reports ALUA only for a disk that has it ([[Alua]]).

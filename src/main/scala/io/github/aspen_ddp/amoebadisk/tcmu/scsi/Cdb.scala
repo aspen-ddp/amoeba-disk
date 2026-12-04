@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi
+package io.github.aspen_ddp.amoebadisk.tcmu.scsi
 
 /** SCSI opcodes, named as in tcmu-runner's scsi_defs.h */
 object Op:

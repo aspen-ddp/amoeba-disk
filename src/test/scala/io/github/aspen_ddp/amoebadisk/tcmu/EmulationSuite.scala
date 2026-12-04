@@ -1,8 +1,8 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 import java.nio.charset.StandardCharsets.US_ASCII
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Emulation, Op, ScsiResult, ScsiStatus, Sense}
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Emulation, Op, ScsiResult, ScsiStatus, Sense}
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 

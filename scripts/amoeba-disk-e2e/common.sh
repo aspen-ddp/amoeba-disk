@@ -38,7 +38,7 @@ refuse_tcmu_runner() {
 }
 
 # The JVM's command line. The aspen launcher runs java as its child, so the JVM is what has to be killed.
-SERVER_PATTERN='io\.github\.aspen_ddp\.aspen\.amoebadisk\.cmdline\.Main serve'
+SERVER_PATTERN='io\.github\.aspen_ddp\.amoebadisk\.cmdline\.Main serve'
 
 server_pid() {
   local pids
@@ -52,7 +52,7 @@ server_config() {
   local args i
   mapfile -d '' args <"/proc/$1/cmdline"
   for ((i = 0; i + 2 < ${#args[@]}; i++)); do
-    if [[ ${args[i]} == io.github.aspen_ddp.aspen.amoebadisk.cmdline.Main && ${args[i + 1]} == serve ]]; then
+    if [[ ${args[i]} == io.github.aspen_ddp.amoebadisk.cmdline.Main && ${args[i + 1]} == serve ]]; then
       echo "${args[i + 2]}"
       return 0
     fi

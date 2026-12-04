@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.{IntegrationTestSuite, LaggingStores, TestNetwork}
 import io.github.aspen_ddp.aspen.client.{StoragePool, Transaction}
@@ -6,7 +6,7 @@ import io.github.aspen_ddp.aspen.client.internal.allocation.PoolObjectAllocator
 import io.github.aspen_ddp.aspen.common.Radicle
 import io.github.aspen_ddp.aspen.common.objects.DataObjectPointer
 import io.github.aspen_ddp.aspen.common.pool.PoolId
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskTestConfig.NoRenewals
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskTestConfig.NoRenewals
 
 import java.util.concurrent.atomic.AtomicBoolean
 import scala.collection.mutable.ListBuffer
@@ -37,7 +37,7 @@ class TakeoverReadSuite extends IntegrationTestSuite with LaggingStores:
   /** Allocates from `pool`, but for the first data object, which is a new disk's fence */
   private final class FenceApart(pool: StoragePool, fencePool: StoragePool) extends PoolObjectAllocator(client, pool):
     private val fenceAllocated = new AtomicBoolean(false)
-    override protected[aspen] def createDataObjectPointer()(using Transaction): Future[DataObjectPointer] =
+    override def createDataObjectPointer()(using Transaction): Future[DataObjectPointer] =
       val from = if fenceAllocated.getAndSet(true) then pool else fencePool
       from.allocationStrategy.createDataObjectPointer(from.poolId)
 

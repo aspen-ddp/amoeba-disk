@@ -1,12 +1,12 @@
-package io.github.aspen_ddp.aspen.amoebadisk.cmdline
+package io.github.aspen_ddp.amoebadisk.cmdline
 
 import io.github.aspen_ddp.aspen.client.PoolObjectAllocatorId
 import io.github.aspen_ddp.aspen.cmdline.CommandLineProgramTests
 import io.github.aspen_ddp.aspen.common.objects.{DataObjectPointer, KeyValueObjectPointer, ObjectId}
 import io.github.aspen_ddp.aspen.common.pool.PoolId
-import io.github.aspen_ddp.aspen.amoebadisk.{DiskAccess, DiskGeometry, DiskInfo, DiskSettings, WriteCache}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.TcmuEvent
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Linux, SysError}
+import io.github.aspen_ddp.amoebadisk.{DiskAccess, DiskGeometry, DiskInfo, DiskSettings, WriteCache}
+import io.github.aspen_ddp.amoebadisk.tcmu.TcmuEvent
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Linux, SysError}
 
 import java.util.UUID
 import scala.collection.mutable

@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.client.{AspenClient, StopRetrying}
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.*
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.*
 
 import java.util.UUID
 

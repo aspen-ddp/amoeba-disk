@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring
+package io.github.aspen_ddp.amoebadisk.tcmu.ring
 
 /** A data-area region: `offset` is from the start of the mapping. */
 final case class Iovec(offset: Long, length: Long)

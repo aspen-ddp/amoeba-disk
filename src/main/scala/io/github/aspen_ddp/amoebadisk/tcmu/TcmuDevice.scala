@@ -1,7 +1,7 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.{Iovec, Ring, RingCorrupt, RingItem}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Cdb, ScsiHandler, ScsiResult, Sense}
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.{Iovec, Ring, RingCorrupt, RingItem}
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Cdb, ScsiHandler, ScsiResult, Sense}
 
 import java.util.concurrent.atomic.AtomicLong
 import java.util.concurrent.locks.{LockSupport, ReentrantReadWriteLock}

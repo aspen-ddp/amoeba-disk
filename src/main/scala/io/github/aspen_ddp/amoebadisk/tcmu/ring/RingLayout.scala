@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring
+package io.github.aspen_ddp.amoebadisk.tcmu.ring
 
 /** Byte offsets and constants of the TCMU shared-memory ring, from `/usr/include/linux/target_core_user.h`.
   * All multi-byte fields are host byte order.

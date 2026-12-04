@@ -1,9 +1,9 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.{AmoebaDiskError, DiskAccess, DiskGeometry, LockableBlockDevice, WriteCache}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.Ring
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Alua, ScsiCommands}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Libc, Linux}
+import io.github.aspen_ddp.amoebadisk.{AmoebaDiskError, DiskAccess, DiskGeometry, LockableBlockDevice, WriteCache}
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.Ring
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Alua, ScsiCommands}
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Libc, Linux}
 import scribe.Level
 
 import java.lang.foreign.{Arena, MemorySegment}

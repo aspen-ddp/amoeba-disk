@@ -1,10 +1,10 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.client.{AspenClient, DataObjectRangeState, InvalidObject, ObjectAllocator, RangedWriteState,
   StopRetrying, Transaction}
 import io.github.aspen_ddp.aspen.common.DataBuffer
 import io.github.aspen_ddp.aspen.common.objects.{DataObjectPointer, KeyAlreadyExists, ObjectRefcount, ObjectRevision}
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.*
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.*
 
 import scala.concurrent.{ExecutionContext, Future}
 import scala.util.{Failure, Success}

@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import com.github.blemale.scaffeine.{Cache, Scaffeine}
 

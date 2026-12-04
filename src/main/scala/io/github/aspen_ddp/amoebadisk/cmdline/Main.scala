@@ -1,14 +1,14 @@
-package io.github.aspen_ddp.aspen.amoebadisk.cmdline
+package io.github.aspen_ddp.amoebadisk.cmdline
 
 import io.github.aspen_ddp.aspen.client.{GroupObjectAllocatorId, ObjectAllocator}
 import io.github.aspen_ddp.aspen.cmdline.{ClientSession, Command, CommandLineProgram, GroupNotFound}
 import io.github.aspen_ddp.aspen.cmdline.ClientSession.createAspenClient
 import io.github.aspen_ddp.aspen.cmdline.CommandSupport.{awaitAndReport, configureLogging, formatBytes, parseByteSize}
-import io.github.aspen_ddp.aspen.amoebadisk.{AmoebaDiskError, DiskAccess, DiskCatalog, DiskHandle, DiskInfo, DiskSettings,
+import io.github.aspen_ddp.amoebadisk.{AmoebaDiskError, DiskAccess, DiskCatalog, DiskHandle, DiskInfo, DiskSettings,
   WriteCache}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.{LinuxTcmuKernel, TcmuEvent, TcmuNetlink, TcmuService}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.dbus.{HandlerLogic, TcmuDbusService}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Libc, Linux}
+import io.github.aspen_ddp.amoebadisk.tcmu.{LinuxTcmuKernel, TcmuEvent, TcmuNetlink, TcmuService}
+import io.github.aspen_ddp.amoebadisk.tcmu.dbus.{HandlerLogic, TcmuDbusService}
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Libc, Linux}
 import scopt.OptionDef
 
 import scala.concurrent.ExecutionContext.Implicits.global

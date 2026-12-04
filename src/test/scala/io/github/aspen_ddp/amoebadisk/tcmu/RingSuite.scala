@@ -1,8 +1,8 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.FakeKernel.{read10, write10}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.{Iovec, Ring, RingCorrupt, RingItem}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.ring.RingLayout.*
+import io.github.aspen_ddp.amoebadisk.tcmu.FakeKernel.{read10, write10}
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.{Iovec, Ring, RingCorrupt, RingItem}
+import io.github.aspen_ddp.amoebadisk.tcmu.ring.RingLayout.*
 import org.scalatest.funsuite.AnyFunSuite
 import org.scalatest.matchers.should.Matchers
 

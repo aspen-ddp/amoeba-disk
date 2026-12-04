@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import scala.concurrent.{Future, Promise}
 import scala.concurrent.duration.FiniteDuration

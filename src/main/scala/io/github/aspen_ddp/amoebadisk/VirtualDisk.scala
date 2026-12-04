@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import java.util.{Arrays, UUID}
 
@@ -7,8 +7,8 @@ import io.github.aspen_ddp.aspen.client.{AspenClient, DataObjectRangeState, Data
 import io.github.aspen_ddp.aspen.client.tkvl.{KVObjectRootManager, LruTierCache, TierCache}
 import io.github.aspen_ddp.aspen.common.objects.{DataObjectPointer, ObjectRevision}
 import io.github.aspen_ddp.aspen.common.util.BackgroundTaskManager.ScheduledTask
-import io.github.aspen_ddp.aspen.amoebadisk.BlockCommitter.{DataCommit, DataInput, MapEntry, MapResult, PendingDelete}
-import io.github.aspen_ddp.aspen.amoebadisk.AmoebaDiskError.*
+import io.github.aspen_ddp.amoebadisk.BlockCommitter.{DataCommit, DataInput, MapEntry, MapResult, PendingDelete}
+import io.github.aspen_ddp.amoebadisk.AmoebaDiskError.*
 
 import scala.collection.mutable
 import scala.collection.mutable.ListBuffer

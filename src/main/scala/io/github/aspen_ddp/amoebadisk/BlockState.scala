@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk
+package io.github.aspen_ddp.amoebadisk
 
 import io.github.aspen_ddp.aspen.common.objects.{DataObjectPointer, ObjectRevision}
 import io.github.aspen_ddp.aspen.common.util.BackgroundTaskManager.ScheduledTask

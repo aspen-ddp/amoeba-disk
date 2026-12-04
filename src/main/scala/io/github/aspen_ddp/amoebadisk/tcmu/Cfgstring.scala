@@ -1,4 +1,4 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 /** The handler-specific part of a TCMU device's cfgstring: `aspen/<disk>`. */
 object Cfgstring:

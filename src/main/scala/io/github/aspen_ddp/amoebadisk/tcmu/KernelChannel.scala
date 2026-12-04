@@ -1,6 +1,6 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.sys.{Libc, Linux}
+import io.github.aspen_ddp.amoebadisk.tcmu.sys.{Libc, Linux}
 
 import java.lang.foreign.Arena
 

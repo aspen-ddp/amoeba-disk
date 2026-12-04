@@ -1,9 +1,9 @@
-package io.github.aspen_ddp.aspen.amoebadisk.tcmu
+package io.github.aspen_ddp.amoebadisk.tcmu
 
 import java.nio.ByteBuffer
 
-import io.github.aspen_ddp.aspen.amoebadisk.{AmoebaDiskError, DiskGeometry, LockState}
-import io.github.aspen_ddp.aspen.amoebadisk.tcmu.scsi.{Alua, Op, ScsiCommands, ScsiResult, ScsiStatus, Sense}
+import io.github.aspen_ddp.amoebadisk.{AmoebaDiskError, DiskGeometry, LockState}
+import io.github.aspen_ddp.amoebadisk.tcmu.scsi.{Alua, Op, ScsiCommands, ScsiResult, ScsiStatus, Sense}
 import org.scalatest.Assertion
 import org.scalatest.matchers.should.Matchers
 
